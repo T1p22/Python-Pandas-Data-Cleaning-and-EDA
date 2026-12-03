@@ -14,6 +14,8 @@ A collection of end-to-end exploratory data analysis (EDA) and data cleaning pro
 * **Key Techniques:** Missing-value handling, genre parsing, ROI/profit feature engineering, trend aggregation, and correlation testing.
 * **Core Takeaway:** Quantifies which genres maximize net profit versus audience reach and defines how strongly production budget scales with financial return.
 
+### 3. Automated Data Sanity-Check Utility (data_sanity_check.py)
+
 ## Tech Stack
 * **Languages & Libraries:** Python, Pandas, NumPy, Matplotlib / Seaborn
 * **Environment:** Jupyter Notebook
